@@ -1,5 +1,3 @@
-### Ava.listen()
-
 The purpose of this method is *communicate* with Ava. Just receive one `string` parameter and returns a Promise. 
 
 ```js

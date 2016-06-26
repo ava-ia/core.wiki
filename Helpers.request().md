@@ -1,6 +1,6 @@
 Method for resolve an *action* using a relation request:
 
-**Example**
+### Example
 ```js
 import { relation, request } from 'ava-ia/lib/helpers'
 
@@ -12,7 +12,7 @@ if (!location) {
 }}
 ```
 
-**Definition**
+### Definition
 ```js
 'use strict';
 import entities from './entities'

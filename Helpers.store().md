@@ -1,6 +1,6 @@
 A method for save `json` *objects* on disk file:
 
-**Example**
+### Example
 ```js
 import { store } from 'ava-ia/lib/helpers';
 
@@ -10,7 +10,7 @@ db.get(key);
 db.set(key, {hello: 'world'});
 ```
 
-**Definition**
+### Definition
 ```js
 // -- More info: https://github.com/typicode/lowdb
 'use strict';

@@ -1,6 +1,6 @@
 A dictionary for use with `action.type` property:
 
-**Use case**
+**Example**
 ```js
 import { entities } from 'ava-ia/lib/helpers'
 

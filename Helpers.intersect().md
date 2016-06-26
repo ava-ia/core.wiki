@@ -1,6 +1,6 @@
 Returns if the intersection between two arrays is successful:
 
-**Example**
+### Example
 ```js
 import { intersect } from 'ava-ia/lib/helpers';
 
@@ -16,7 +16,7 @@ intersect(b, c);
 //true
 ```
 
-**Definition**
+### Definition
 ```js
 'use strict';
 

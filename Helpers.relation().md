@@ -1,13 +1,13 @@
 Extract the relation value of a determinate *array* key list:
 
-**Example**
+### Example
 ```js
 import { relation } from 'ava-ia/lib/helpers'
 
 const { location, when } = relation(['when', 'location'], state);
 ```
 
-**Definition**
+### Definition
 ```js
 'use strict';
 

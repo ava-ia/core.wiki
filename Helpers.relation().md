@@ -12,7 +12,7 @@ const { location, when } = relation(['when', 'location'], state);
 'use strict';
 
 export default (keys, state) => {
-  const relations = state.relations or {};
+  const relations = state.relations || {};
   let found = {};
   keys.filter(key => relations[key] ? found[key] = relations[key].text : null)
 

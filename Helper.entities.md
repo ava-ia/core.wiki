@@ -1,6 +1,6 @@
 A dictionary for use with `action.type` property:
 
-**Example**
+### Example
 ```js
 import { entities } from 'ava-ia/lib/helpers'
 
@@ -13,7 +13,7 @@ state.action = {
 ...
 ```
 
-**Definition**
+### Definition
 ```
 'use strict';
 

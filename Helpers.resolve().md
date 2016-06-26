@@ -1,6 +1,6 @@
 A shortcut method for auto resolve promises when we only have one *intent*:
 
-**Definition**
+### Definition
 ```js
 'use strict';
 

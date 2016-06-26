@@ -1,6 +1,6 @@
 A method for get a determinate key from your `config.json` file.
 
-**use**
+**Example**
 ```js
 import { config } from 'ava-ia/lib/helpers';
 
@@ -10,8 +10,7 @@ console.log(credentials);
 // { "url": "https://api.themoviedb.org/", "apikey": "{your_api_key}"  }
 ```
 
-
-**definition**
+**Definition**
 ```js
 'use strict';
 

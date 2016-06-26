@@ -1,0 +1,1 @@
+Feel free to offer new features, improvements or anything you can think of. This project makes sense with your participation and experience using Ava.
